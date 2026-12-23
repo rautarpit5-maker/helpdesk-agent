@@ -1,0 +1,10 @@
+langchain>=1,<2
+langchain-groq>=1,<2
+langchain-mcp-adapters
+mcp>=1.9,<2
+chromadb
+psycopg[binary]
+groq
+gradio
+gTTS
+tokenizers<1

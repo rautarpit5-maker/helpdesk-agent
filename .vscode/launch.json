@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Helpdesk app",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "app.ui",
+            "cwd": "${workspaceFolder}",
+            "envFile": "${workspaceFolder}/.env",
+            "env": {
+                "DATABASE_URL": "postgresql://postgres:postgres@127.0.0.1:5433/helpdesk",
+                "HOST": "127.0.0.1"
+            }
+        },
+        {
+            "name": "Run tests",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_tests.py",
+            "cwd": "${workspaceFolder}",
+            "envFile": "${workspaceFolder}/.env",
+            "env": {
+                "DATABASE_URL": "postgresql://postgres:postgres@127.0.0.1:5433/helpdesk"
+            }
+        }
+    ]
+}
