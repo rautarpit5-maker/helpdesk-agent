@@ -2,6 +2,9 @@
 import time
 from pathlib import Path
 from app.agent import ask
+import sys
+
+sys.stdout.reconfigure(encoding="utf-8")
 
 QUESTIONS = [
     "How many paid leave days do I get per year?",
@@ -23,4 +26,5 @@ for i, q in enumerate(QUESTIONS, 1):
     print(i, q, "->", answer)
     out.append(f"\n**{i}. {q}**\n\n{answer}")
 readme = Path("README.md")
-readme.write_text(readme.read_text().split("<!--RESULTS-->")[0] + "\n".join(out) + "\n")
+readme.write_text(readme.read_text(encoding="utf-8").split("<!--RESULTS-->")[0] + "\n".join(out) + "\n",
+                  encoding="utf-8")
